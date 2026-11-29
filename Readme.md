@@ -4,7 +4,7 @@
 Sarcasm Detection in News Headlines with LSTM
 Deep Learning course project. An LSTM model that reads a news headline and predicts whether it is sarcastic or not.
 
-                                                    **1. Introduction**
+                                      **1. Introduction**
 Sequential data is data where the order matters. Text is a good example: "not good" and "good, not" can mean different things, so the model has to read the words in order.
 A basic RNN reads a sequence step by step and keeps a hidden state as memory. The problem is the vanishing gradient: when a sentence is long, the model forgets the early words. LSTM (Long Short-Term Memory) fixes this with a cell state (long-term memory) and three gates:
 
@@ -16,7 +16,7 @@ Output gate	decides what to send out as the hidden state
 In this project I use an LSTM because sarcasm often depends on the whole sentence. The meaning is only clear when the model connects the start of the headline with the end.
 
 
-                                                    **2. Case Description**
+                                      **2. Case Description**
 
 Problem: 
 Sarcasm detection. Given a news headline, classify it as sarcastic (1) or not sarcastic (0).
@@ -29,7 +29,7 @@ Task type: binary text classification.
 Model: Embedding → LSTM(64) → Dropout → Dense → Sigmoid
 
 
-                                                    **3. Data Description**
+                                      **3. Data Description**
 
 Source: News Headlines Dataset for Sarcasm Detection by Rishabh Misra, on Kaggle: https://www.kaggle.com/datasets/rmisra/news-headlines-dataset-for-sarcasm-detection
 
@@ -53,7 +53,7 @@ Tokenization with TextVectorization (vocabulary of the 10,000 most common words,
 Padding or cutting every headline to the same length (95th percentile of the headline length in words).
 
 
-                                                    **4. Performance Analysis**
+                                      **4. Performance Analysis**
 
 Metrics: accuracy, precision, recall, F1-score, and the confusion matrix on the test set.
 
@@ -81,7 +81,7 @@ Words outside the 10,000-word vocabulary are treated as unknown.
 Possible improvements: Bidirectional LSTM, pre-trained embeddings (GloVe), tuning units/dropout/learning rate, or a Transformer model such as BERT.
 
 
-                                                             **5. Coding**
+                                        **5. Coding**
 
 How to run in Google Colab:
 - Open the notebook in Colab (badge above, or upload the file).
